@@ -1,5 +1,3 @@
-Session 1
-
 ### Prolog
 **[[Hafendocks]]**  
 Ein Schiffscontainer voll Erde landet in der Stadt. Unter der Erde liegt ein undifferenzierter Gegenstand aus Holz verborgen.
